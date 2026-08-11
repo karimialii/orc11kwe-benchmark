@@ -7,6 +7,8 @@ rig — R245fa working fluid, plate heat exchangers, screw expander at a
 fixed 5000 rpm — built and characterized under the ORCNext project (public
 steady-state validation dataset, Table 5).
 
+![Cycle layout](assets/orc11kwe.svg)
+
 **Result:** at both ends of the rig's published operating envelope,
 ThermoWave's computed evaporator working-fluid duty lands well inside the
 paper's own ±5% heat-balance closure band — −3.3% low-flow/low-temperature,
